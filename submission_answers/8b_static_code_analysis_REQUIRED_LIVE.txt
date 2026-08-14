@@ -1,0 +1,7 @@
+DO NOT SUBMIT THIS HEADER. Run this command in the IBM Skills Network lab and paste the complete real terminal output.
+
+cd /home/project/final_project
+pylint server.py
+
+The final line must show:
+Your code has been rated at 10.00/10

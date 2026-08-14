@@ -1,0 +1,37 @@
+Update my EXISTING public GitHub repository:
+https://github.com/geo4design/emotion-detector-final-project
+
+Use the corrected local project folder I provide to you (the extracted emotion_detector_100_percent folder).
+
+MANDATORY:
+1. Work only inside that repository.
+2. Do not create a new GitHub repository.
+3. Preserve the existing public repository URL and main branch.
+4. Replace/update the repository files with the corrected versions from the supplied folder.
+5. Confirm README.md begins with exactly:
+   # Final Project
+   and contains exactly:
+   The name of this project is Final Project.
+6. Confirm server.py imports exactly:
+   from EmotionDetection.emotion_detection import emotion_detector
+7. Confirm test_emotion_detection.py imports exactly:
+   from EmotionDetection.emotion_detection import emotion_detector
+8. Confirm a root-level emotion_detection.py exists so this works from the repository root:
+   from emotion_detection import emotion_detector
+9. Run:
+   python3 -m unittest test_emotion_detection.py -v
+   All tests must pass.
+10. Install requirements if needed and run:
+    pylint server.py
+11. If Pylint is below 10.00/10, make only code-quality/style changes needed to server.py without changing application behavior, and rerun until it is 10.00/10.
+12. Commit all corrected files with message:
+    Fix rubric-specific final project requirements
+13. Push to the existing main branch.
+14. Verify the public README and source files after push.
+
+At the end give me:
+A. the commit hash,
+B. the public README URL,
+C. the public server.py URL,
+D. the public test_emotion_detection.py URL,
+E. the COMPLETE final terminal output from `pylint server.py`, including the 10.00/10 line.

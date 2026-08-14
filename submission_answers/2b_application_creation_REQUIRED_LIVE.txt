@@ -1,0 +1,8 @@
+DO NOT SUBMIT THIS HEADER. Run these commands in the IBM Skills Network lab from /home/project/final_project and paste the real terminal session.
+
+cd /home/project/final_project
+python3
+>>> from emotion_detection import emotion_detector
+>>> emotion_detector("I am glad this happened")
+<REAL WATSON DICTIONARY OUTPUT HERE>
+>>> exit()

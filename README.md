@@ -1,13 +1,18 @@
-# Emotion Detector
+# Final Project
 
-Final project for an AI-based web application that detects emotions in text using the Watson NLP EmotionPredict service and exposes the result through a Flask web interface.
+The name of this project is Final Project.
+
+## Emotion Detector
+
+This final project is an AI-based web application that detects emotions in text using the Watson NLP EmotionPredict service and exposes the result through a Flask web interface.
 
 ## Project structure
 
+- `emotion_detection.py` - compatibility module used during the initial application test
 - `EmotionDetection/emotion_detection.py` - Watson NLP emotion detection function
-- `EmotionDetection/__init__.py` - package export
-- `server.py` - Flask deployment
-- `test_emotion_detection.py` - unit tests
+- `EmotionDetection/__init__.py` - package initialization
+- `server.py` - Flask web deployment
+- `test_emotion_detection.py` - required unit tests
 - `templates/index.html` - web interface
 - `static/style.css` - interface styling
 

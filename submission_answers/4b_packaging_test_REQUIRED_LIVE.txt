@@ -1,0 +1,8 @@
+DO NOT SUBMIT THIS HEADER. Run these commands in the IBM Skills Network lab and paste the real terminal session.
+
+cd /home/project/final_project
+python3
+>>> from EmotionDetection.emotion_detection import emotion_detector
+>>> emotion_detector("I am really mad about this")
+<REAL WATSON DICTIONARY OUTPUT HERE; dominant_emotion MUST be 'anger'>
+>>> exit()
