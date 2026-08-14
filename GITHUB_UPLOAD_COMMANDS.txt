@@ -1,0 +1,27 @@
+GITHUB UPLOAD STEPS
+===================
+
+1. Sign in to GitHub and create a NEW PUBLIC repository named:
+   emotion-detector-final-project
+
+2. Do NOT initialize it with a README, .gitignore, or license because this package already contains those files.
+
+3. In a terminal, enter the extracted project folder and run:
+
+   cd emotion_detector_final
+   git init
+   git add .
+   git commit -m "Complete Emotion Detector final project"
+   git branch -M main
+   git remote add origin https://github.com/YOUR_GITHUB_USERNAME/emotion-detector-final-project.git
+   git push -u origin main
+
+4. Confirm these two URLs open publicly while logged out of GitHub:
+
+   Question 1:
+   https://github.com/YOUR_GITHUB_USERNAME/emotion-detector-final-project/blob/main/README.md
+
+   Question 6:
+   https://github.com/YOUR_GITHUB_USERNAME/emotion-detector-final-project/blob/main/EmotionDetection/__init__.py
+
+5. Replace YOUR_GITHUB_USERNAME with your real GitHub username before submitting.

@@ -1,0 +1,10 @@
+IMPORTANT: Run this in the IBM Skills Network lab after installing pylint. Do not submit this placeholder as terminal evidence.
+
+Command:
+pylint server.py
+
+Your final terminal capture should end with a perfect score similar to:
+--------------------------------------------------------------------
+Your code has been rated at 10.00/10
+
+If the score is below 10.00/10, fix every reported warning before copying the terminal output into Question 16.

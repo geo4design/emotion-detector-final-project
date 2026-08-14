@@ -1,0 +1,2 @@
+Import successful: emotion_detector
+{'anger': 0.004, 'disgust': 0.001, 'fear': 0.004, 'joy': 0.992, 'sadness': 0.014, 'dominant_emotion': 'joy'}
